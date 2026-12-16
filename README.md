@@ -187,6 +187,7 @@ Point-and-click classics — mostly LucasArts/Sierra titles running via js-dos o
 | Project | Notes |
 |---------|-------|
 | [EmulatorJS](https://emulatorjs.org/) | NES, SNES, N64, Game Boy/GBA, DS, Genesis, PlayStation, PSP, Atari, Neo Geo, Arcade, and more. |
+| [PlayRetroHub](https://playretrohub.com/) | Browser-based multi-system retro game collection powered by EmulatorJS, with keyboard, touch and gamepad support; no user-supplied files needed for listed games. Game licenses vary. |
 | [RetroArch Web Player](https://web.libretro.com/) | Official browser build of RetroArch. |
 | [webretro](https://binbashbanana.github.io/webretro/) | Standalone RetroArch-in-browser front-end. |
 | [webЯcade](https://www.webrcade.com/) | Beautiful, app-store-style web front-end for emulation. |
