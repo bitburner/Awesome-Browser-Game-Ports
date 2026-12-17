@@ -198,7 +198,7 @@ Point-and-click classics — mostly LucasArts/Sierra titles running via js-dos o
 | Category | Projects |
 |----------|----------|
 | **DOS** | [js-dos](https://js-dos.com/) · [DOSBox](https://www.dosbox.com/) |
-| **PC / x86** | [v86](https://copy.sh/v86/) |
+| **PC / x86** | [Berrry Wine](https://berrry.wine/) · [v86](https://copy.sh/v86/) |
 | **Console / Arcade** | [EmulatorJS](https://emulatorjs.org/) · [RetroArch Web](https://web.libretro.com/) · [webretro](https://binbashbanana.github.io/webretro/) |
 | **Flash** | [Ruffle](https://ruffle.rs/) |
 | **Java** | [CheerpJ](https://cheerpj.com/) |
