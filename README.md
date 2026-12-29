@@ -130,6 +130,7 @@ Point-and-click classics — mostly LucasArts/Sierra titles running via js-dos o
 | Game | Notes | Link | Assets |
 |------|-------|------|:------:|
 | Diablo | Browser port using DevilutionX | [DiabloWeb](https://d07riv.github.io/diabloweb/) | 🔑 |
+| Lantern Dynasty | Official WebAssembly port of the Windows online RPG. Desktop Chrome or Edge; free account required, ages 16+. | [Play](https://lanterndynasty.com/play/?utm_source=awesome_browser_game_ports&utm_medium=directory&utm_campaign=launch) | 🎮🌐 |
 | Ultima Underworld: The Stygian Abyss | Landmark first-person RPG, in-browser via js-dos | [dos.zone](https://dos.zone/ultima-underworld-the-stygian-abyss-1992/) | 🎮 |
 | Prince of Persia | DOS version in-browser via js-dos | [dos.zone](https://dos.zone/prince-of-persia-1990/) | 🎮 |
 | Betrayal at Krondor | Classic RPG, playable online | [PlayClassic](https://playclassic.games/games/role-playing-dos-games-online/) | 🎮 |
