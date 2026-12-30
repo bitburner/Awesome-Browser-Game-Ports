@@ -134,6 +134,7 @@ Point-and-click classics — mostly LucasArts/Sierra titles running via js-dos o
 | Prince of Persia | DOS version in-browser via js-dos | [dos.zone](https://dos.zone/prince-of-persia-1990/) | 🎮 |
 | Betrayal at Krondor | Classic RPG, playable online | [PlayClassic](https://playclassic.games/games/role-playing-dos-games-online/) | 🎮 |
 | Morrowind | Experimental OpenMW WebAssembly builds | [OpenMW](https://openmw.org/) | 🔑 |
+| Chronicles of the Early Tang | Fan port of a keypad-phone (J2ME) RPG, made with Godot; original game assets are included | [Keypad Era](https://xianliflc.github.io/java_port_games/chutang/play/index.en.html) | 🎮 |
 
 ---
 
